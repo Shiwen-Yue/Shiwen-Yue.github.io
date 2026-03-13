@@ -1,0 +1,18 @@
+project:
+  type: website
+
+website:
+  title: "岳诗文的个人主页"
+  navbar:
+    left:
+      - href: index.qmd
+        text: 首页
+      - href: about.qmd
+        text: 关于我
+
+format:
+  html:
+    theme: litera  # 清新简约主题
+    css: styles.css # 引用美化样式文件
+    toc: false      # 关闭侧边目录，更简洁
+    smooth-scroll: true # 滚动更顺滑
